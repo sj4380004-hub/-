@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <title>أكاديمية بُعد جديد</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- Navbar -->
+<header>
+    <div class="logo">📐 أكاديمية بُعد جديد</div>
+    <nav>
+        <a href="#">الرئيسية</a>
+        <a href="#">الدورات</a>
+        <a href="#">تواصل معنا</a>
+    </nav>
+</header>
+
+<!-- Hero Section -->
+<section class="hero">
+    <h1>أكاديمية بُعد جديد التعليمية</h1>
+    <p>تعلم الرياضيات والفيزياء بأسلوب بسيط واحترافي</p>
+    
+    <div class="buttons">
+        <button class="btn primary">ابدأ الآن</button>
+        <button class="btn secondary">تواصل معنا</button>
+    </div>
+</section>
+
+<!-- Features -->
+<section class="features">
+    <div class="card">
+        💡 <h3>شرح مبسط</h3>
+        <p>تبسيط أصعب المسائل</p>
+    </div>
+
+    <div class="card">
+        ⏱️ <h3>مرونة</h3>
+        <p>تعلم في أي وقت</p>
+    </div>
+
+    <div class="card">
+        📊 <h3>تدريب مكثف</h3>
+        <p>حل أسئلة وزارية</p>
+    </div>
+</section>
+
+<!-- Footer -->
+<footer>
+    <p>© 2026 أكاديمية بُعد جديد</p>
+</footer>
+
+</body>
+</html>

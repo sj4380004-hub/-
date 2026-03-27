@@ -1,0 +1,196 @@
+<!DOCTYPE html><html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<link rel="stylesheet" href="style.css">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>أكاديمية بُعد جديد</title>
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@300;400;700&display=swap" rel="stylesheet"><style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Cairo', sans-serif;
+}
+
+body{
+    height:100vh;
+    background: radial-gradient(circle at top, #1b1f4a, #05071f 80%);
+    color:#fff;
+    overflow-x:hidden;
+}
+
+/* NAVBAR */
+nav{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:20px 60px;
+}
+
+nav ul{
+    display:flex;
+    gap:30px;
+    list-style:none;
+}
+
+nav a{
+    color:#cfcfff;
+    text-decoration:none;
+    transition:0.3s;
+}
+
+nav a:hover{
+    color:#fff;
+}
+
+.logo{
+    font-size:22px;
+    font-weight:bold;
+}
+
+/* HERO */
+.hero{
+    text-align:center;
+    padding:100px 20px 40px;
+}
+
+.hero h1{
+    font-size:52px;
+    background: linear-gradient(90deg,#ffffff,#7ec8ff);
+    -webkit-background-clip:text;
+    -webkit-text-fill-color:transparent;
+    margin-bottom:20px;
+}
+
+.hero p{
+    color:#cfd3ff;
+    margin-bottom:40px;
+    font-size:18px;
+}
+
+/* BUTTONS */
+.buttons{
+    display:flex;
+    justify-content:center;
+    gap:20px;
+}
+
+.btn{
+    padding:15px 40px;
+    border-radius:12px;
+    font-size:16px;
+    cursor:pointer;
+    border:none;
+    transition:0.3s;
+}
+
+.btn-primary{
+    background:linear-gradient(45deg,#00c6ff,#0072ff);
+    color:white;
+    box-shadow:0 0 20px rgba(0,150,255,0.6);
+}
+
+.btn-primary:hover{
+    transform:translateY(-3px);
+    box-shadow:0 0 30px rgba(0,150,255,0.9);
+}
+
+.btn-secondary{
+    background:transparent;
+    border:1px solid rgba(255,255,255,0.3);
+    color:white;
+}
+
+.btn-secondary:hover{
+    background:rgba(255,255,255,0.1);
+}
+
+/* FEATURES */
+.features{
+    display:flex;
+    justify-content:center;
+    gap:30px;
+    margin-top:80px;
+    padding:0 20px 100px;
+    flex-wrap:wrap;
+}
+
+.card{
+    width:260px;
+    padding:35px 25px;
+    border-radius:20px;
+    text-align:center;
+    background:rgba(255,255,255,0.05);
+    border:1px solid rgba(255,255,255,0.15);
+    backdrop-filter:blur(12px);
+    transition:0.4s;
+    box-shadow:0 0 25px rgba(0,0,0,0.5);
+}
+
+.card:hover{
+    transform:translateY(-10px) scale(1.03);
+    box-shadow:0 0 40px rgba(0,150,255,0.4);
+}
+
+.icon{
+    font-size:40px;
+    margin-bottom:15px;
+}
+
+.card h3{
+    font-size:22px;
+    margin-bottom:10px;
+}
+
+.card p{
+    color:#cfcfff;
+    font-size:14px;
+}
+
+/* FOOTER */
+footer{
+    text-align:center;
+    padding:20px;
+    color:#aaa;
+}
+
+/* STARS BACKGROUND */
+body::before{
+    content:"";
+    position:fixed;
+    width:100%;
+    height:100%;
+    background:url('https://www.transparenttextures.com/patterns/stardust.png');
+    opacity:0.4;
+    z-index:-1;
+}
+
+</style></head><body><nav>
+<div class="logo">أكاديمية بُعد جديد</div>
+<ul>
+<li><a href="#">الرئيسية</a></li>
+<li><a href="#">الدورات</a></li>
+<li><a href="#">تواصل معنا</a></li>
+</ul>
+</nav><section class="hero">
+<h1>أكاديمية بُعد جديد التعليمية</h1>
+<p>تعلم الرياضيات والفيزياء بأسلوب بسيط واحترافي</p><div class="buttons">
+<button class="btn btn-secondary">تواصل معنا</button>
+<button class="btn btn-primary">ابدأ الآن</button>
+</div>
+</section><section class="features"><div class="card">
+<div class="icon">💡</div>
+<h3>شرح مبسط</h3>
+<p>تبسيط أصعب المسائل</p>
+</div><div class="card">
+<div class="icon">⏱️</div>
+<h3>مرونة</h3>
+<p>تعلم في أي وقت</p>
+</div><div class="card">
+<div class="icon">📈</div>
+<h3>تدريب مكثف</h3>
+<p>حل أسئلة وزارية</p>
+</div></section><footer>
+© 2026 أكاديمية بُعد جديد
+</footer></body>
+</html>

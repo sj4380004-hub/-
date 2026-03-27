@@ -1,0 +1,174 @@
+/* RESET */
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Cairo', sans-serif;
+}
+
+/* BACKGROUND */
+body{
+    background: radial-gradient(circle at 50% 30%, #2a2f6e 0%, #12153d 40%, #05071f 100%);
+    color:#fff;
+    overflow-x:hidden;
+}
+
+/* STARS */
+body::before{
+    content:"";
+    position:fixed;
+    width:100%;
+    height:100%;
+    background:url("https://www.transparenttextures.com/patterns/stardust.png");
+    opacity:0.35;
+    z-index:-1;
+}
+
+/* NAVBAR */
+nav{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:20px 60px;
+}
+
+nav ul{
+    display:flex;
+    gap:30px;
+    list-style:none;
+}
+
+nav a{
+    color:#cfd3ff;
+    text-decoration:none;
+    transition:0.3s;
+}
+
+nav a:hover{
+    color:#ffffff;
+}
+
+/* HERO */
+.hero{
+    text-align:center;
+    padding:100px 20px 50px;
+}
+
+/* TITLE GRADIENT */
+.hero h1{
+    font-size:52px;
+    background: linear-gradient(90deg, #ffffff, #8fd3ff, #4facfe);
+    -webkit-background-clip:text;
+    -webkit-text-fill-color:transparent;
+    margin-bottom:20px;
+}
+
+/* TEXT */
+.hero p{
+    color:#cfd3ff;
+    font-size:18px;
+    margin-bottom:40px;
+}
+
+/* BUTTONS */
+.buttons{
+    display:flex;
+    justify-content:center;
+    gap:20px;
+}
+
+/* BASE BUTTON */
+.btn{
+    padding:15px 40px;
+    border-radius:12px;
+    border:none;
+    cursor:pointer;
+    font-size:16px;
+    transition:0.3s;
+}
+
+/* PRIMARY BUTTON (GLOW BLUE) */
+.btn-primary{
+    background: linear-gradient(45deg, #00c6ff, #0072ff);
+    color:white;
+    box-shadow:
+        0 0 10px rgba(0,150,255,0.6),
+        0 0 20px rgba(0,150,255,0.5),
+        0 0 40px rgba(0,150,255,0.3);
+}
+
+.btn-primary:hover{
+    transform:translateY(-3px);
+    box-shadow:
+        0 0 20px rgba(0,150,255,0.9),
+        0 0 40px rgba(0,150,255,0.6),
+        0 0 60px rgba(0,150,255,0.4);
+}
+
+/* SECONDARY BUTTON */
+.btn-secondary{
+    background: rgba(255,255,255,0.05);
+    border:1px solid rgba(255,255,255,0.3);
+    backdrop-filter:blur(6px);
+    color:white;
+}
+
+.btn-secondary:hover{
+    background: rgba(255,255,255,0.1);
+}
+
+/* FEATURES */
+.features{
+    display:flex;
+    justify-content:center;
+    gap:30px;
+    padding:60px 20px;
+    flex-wrap:wrap;
+}
+
+/* CARD GLASS */
+.card{
+    width:260px;
+    padding:35px 25px;
+    border-radius:20px;
+    text-align:center;
+    background: rgba(255,255,255,0.05);
+    border:1px solid rgba(255,255,255,0.2);
+    backdrop-filter: blur(12px);
+    box-shadow:
+        0 0 20px rgba(0,0,0,0.6),
+        0 0 30px rgba(100,150,255,0.2);
+    transition:0.4s;
+}
+
+/* CARD HOVER */
+.card:hover{
+    transform: translateY(-10px) scale(1.03);
+    box-shadow:
+        0 0 30px rgba(0,150,255,0.5),
+        0 0 60px rgba(0,150,255,0.3);
+}
+
+/* ICON */
+.icon{
+    font-size:40px;
+    margin-bottom:15px;
+}
+
+/* CARD TEXT */
+.card h3{
+    margin-bottom:10px;
+    font-size:22px;
+}
+
+.card p{
+    color:#cfd3ff;
+    font-size:14px;
+}
+
+/* FOOTER */
+footer{
+    text-align:center;
+    padding:20px;
+    color:#aaa;
+}

@@ -1,0 +1,155 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Cairo", sans-serif;
+}
+
+body {
+    background: #f2f5fb;
+}
+
+/* NAVBAR */
+.navbar {
+    background: linear-gradient(90deg,#1e3c72,#2a5298);
+    padding: 15px 50px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    color: #fff;
+}
+
+.navbar nav a {
+    color: #fff;
+    margin: 0 12px;
+    text-decoration: none;
+}
+
+.login {
+    background: #fff;
+    color: #1e3c72;
+    border: none;
+    padding: 8px 18px;
+    border-radius: 20px;
+}
+
+/* HERO */
+.hero {
+    background: linear-gradient(135deg,#1e3c72,#2a5298);
+    padding: 80px 50px;
+    color: #fff;
+}
+
+.hero-content {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.hero-text {
+    width: 50%;
+}
+
+.hero-text h1 {
+    font-size: 36px;
+    margin-bottom: 15px;
+}
+
+.calc-box {
+    margin-top: 20px;
+}
+
+.calc-box input {
+    padding: 12px;
+    width: 260px;
+    border-radius: 6px;
+    border: none;
+}
+
+.calc-box button {
+    padding: 12px 20px;
+    background: #2ecc71;
+    border: none;
+    color: #fff;
+    border-radius: 6px;
+}
+
+.hero-image {
+    width: 40%;
+}
+
+.fake-image {
+    height: 250px;
+    background: rgba(255,255,255,0.2);
+    border-radius: 15px;
+}
+
+/* SERVICES */
+.services {
+    padding: 50px;
+    display: grid;
+    grid-template-columns: repeat(4,1fr);
+    gap: 20px;
+}
+
+.card {
+    padding: 25px;
+    border-radius: 12px;
+    color: #fff;
+    text-align: center;
+}
+
+.green {background:#2ecc71;}
+.blue {background:#3498db;}
+.orange {background:#f39c12;}
+.purple {background:#9b59b6;}
+
+/* EXAMPLES */
+.examples {
+    padding: 50px;
+    text-align: center;
+}
+
+.example-grid {
+    margin-top: 25px;
+    display: grid;
+    grid-template-columns: repeat(4,1fr);
+    gap: 20px;
+}
+
+.example {
+    background: #fff;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 6px 15px rgba(0,0,0,0.1);
+}
+
+.example span {
+    color: #555;
+}
+
+/* CTA */
+.cta {
+    background: linear-gradient(90deg,#1e3c72,#2a5298);
+    color: #fff;
+    padding: 50px;
+    text-align: center;
+}
+
+.cta-buttons button {
+    margin: 10px;
+    padding: 12px 25px;
+    border-radius: 25px;
+    border: none;
+}
+
+.main {background:#2ecc71;color:#fff;}
+.alt {background:#fff;color:#1e3c72;}
+
+/* FOOTER */
+footer {
+    background:#0f2a44;
+    color:#fff;
+    text-align:center;
+    padding:20px;
+}
